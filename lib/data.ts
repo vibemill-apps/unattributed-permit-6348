@@ -182,3 +182,4 @@ export const pageMeta: Metadata = {
   summary: "At the National World War II Memorial, historian Alex Kershaw has found an unlikely way to keep D-Day alive: live social media posts timed to the events of June 6, 1944.",
   sourceUrl: "https://www.npr.org/2026/06/06/nx-s1-5847932/why-one-historian-uses-social-media-to-remember-d-day-in-real-time"
 };
+// idk
